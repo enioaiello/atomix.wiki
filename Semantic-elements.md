@@ -44,7 +44,7 @@ Specific additional elements can be added via **Atomix**: an improved navbar (wi
 ### Navbar template
 
 The navbar is one of the first things you need to do on your site: it contains everything the user needs to navigate freely between your site's various functionalities. For example, an icon redirecting to an account area, a list of main pages, your company/project logo.\
-**Altomix** makes navbars quick, easy and consistent.
+**Atomix** makes navbars quick, easy and consistent.
 
 ```html
 <header class="header">
