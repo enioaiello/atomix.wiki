@@ -81,7 +81,9 @@ About this code:
 - The `brand` container stores information about your company (in the form of a link). You can integrate an image, a title, a subtitle, an icon…
 - The `menu` list contains internal, external and disabled links. You can include your site's main links, links to potential partners and more.
 - The `separator` is a modular invisible separator that can be added as many times as required. It automatically separates your navbar elements by spacing them apart. The separator takes up as much space as possible.
-- The `icons` container stores all your icons: social icons, functionality icons... You can use external tools or images to define your icons. Fontawesome and Remixicon recommended!
+- The `icons` container stores all your icons: social icons, functionality icons… You can use external tools or images to define your icons. Fontawesome and Remixicon recommended!
+
+If you need a header that “sticks” to the top of your page, simply use the `fixed` class on the header.
 
 ### Main template
 
@@ -112,3 +114,4 @@ You can use the same elements present in the header.
 - `center` aligns content horizontally and vertically
 - `horizontal` aligns content horizontally
 - `vertically` aligns content vertically
+- `fixed` allows you to have a header that stays on your page
