@@ -63,7 +63,7 @@ The default font is `'Lato', sans-serif`. You can apply a custom font, use defau
 
 - Normal: none (`'Lato', sans-serif`)
 - Serif: `serif` (`'Faculty Glyphic', serif`)
-- Mono: `none` (`'Geist Mono', monospace`)
+- Mono: `mono` (`'Geist Mono', monospace`)
 - Display: `display` (`'Sour Gummy', cursive`)
 - Dots: `dots` (`'Doto', sans-serif`)
 
