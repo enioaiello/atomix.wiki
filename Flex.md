@@ -1,5 +1,3 @@
-# Flexbox in Atomix
-
 **Atomix** provides built-in support for Flexbox, allowing you to easily manage layout positioning with simple class names.
 
 ## Using Flex
